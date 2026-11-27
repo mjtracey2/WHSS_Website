@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en-CA" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a Quote | WHSS</title>
+  <meta name="description" content="Build your WHSS home security kit, choose a monitoring plan and see your total instantly.">
+  <link rel="icon" href="images/logo-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="images/logo-mark.svg" alt="" width="38" height="42">
+        <span class="brand-text">
+          <span class="brand-name">WHSS</span>
+          <span class="brand-sub">Windsor Home Security Systems</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Products &amp; Services</a></li>
+          <li><a href="quote.html" aria-current="page">Get a Quote</a></li>
+          <li class="nav-research"><a href="research.html">MIS Research</a></li>
+          <li><a href="references.html">References</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Page header -->
+    <section class="page-hero page-hero--compact" aria-labelledby="page-title">
+      <div class="container">
+        <span class="eyebrow">Get a Quote</span>
+        <h1 id="page-title">Build your kit. <span class="accent">See your price.</span></h1>
+        <p class="hero-lead">Pick your products, choose how you want your home monitored, and send us your details. Your total updates as you go, and shipping is always free.</p>
+        <ol class="progress-steps">
+          <li><a href="#builder"><span>1</span>Build your kit</a></li>
+          <li><a href="#plan"><span>2</span>Choose a plan</a></li>
+          <li><a href="#details"><span>3</span>Send your details</a></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section quote-section" id="builder" aria-labelledby="builder-title">
+      <div class="container quote-layout">
+        <div class="quote-main">
+          <!-- Step 1: kit -->
+          <div class="card quote-card">
+            <div class="quote-card-head">
+              <span class="step-num" aria-hidden="true">1</span>
+              <div>
+                <h2 id="builder-title">Build your kit</h2>
+                <p>Start from a kit or add products one at a time.</p>
+              </div>
+            </div>
+
+            <div class="preset-row" role="group" aria-label="Starter kits">
+              <button class="preset-btn" type="button" data-preset="apartment">
+                <strong>Apartment starter</strong>
+                <span>Hub, 1 door sensor pack, motion sensor, indoor camera</span>
+                <em class="preset-price" data-preset-total="apartment"></em>
+              </button>
+              <button class="preset-btn" type="button" data-preset="house-essentials">
+                <strong>House essentials</strong>
+                <span>Hub, 2 door sensor packs, motion sensor</span>
+                <em class="preset-price" data-preset-total="house-essentials"></em>
+              </button>
+              <button class="preset-btn" type="button" data-preset="full">
+                <strong>Full coverage</strong>
+                <span>Hub, 3 door sensor packs, 2 motion, 3 cameras, siren</span>
+                <em class="preset-price" data-preset-total="full"></em>
+              </button>
+            </div>
+
+            <p class="builder-notice" id="builder-notice" role="status" aria-live="polite"></p>
+
+            <ul class="product-rows">
+              <li class="product-row" data-sku="FG-CA100" data-name="Sentinel Hub (CA Edition)" data-price="199">
+                <img src="images/hub.svg" alt="" width="56" height="56">
+                <div class="product-row-info">
+                  <strong>Sentinel Hub (CA Edition)</strong>
+                  <span>$199.00 &middot; <span class="row-note">Required: included with every kit</span></span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" data-step="-1" aria-label="Remove one Sentinel Hub">&minus;</button>
+                  <label class="visually-hidden" for="qty-FG-CA100">Sentinel Hub quantity</label>
+                  <input type="number" id="qty-FG-CA100" class="qty-input" min="0" max="10" value="0" inputmode="numeric" aria-describedby="kit-error">
+                  <button type="button" class="stepper-btn" data-step="1" aria-label="Add one Sentinel Hub">+</button>
+                </div>
+              </li>
+              <li class="product-row" data-sku="FG-CA110" data-name="Indoor Camera Kit" data-price="109">
+                <img src="images/camera-indoor.svg" alt="" width="56" height="56">
+                <div class="product-row-info">
+                  <strong>Indoor Camera Kit</strong>
+                  <span>$109.00</span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" data-step="-1" aria-label="Remove one Indoor Camera Kit">&minus;</button>
+                  <label class="visually-hidden" for="qty-FG-CA110">Indoor Camera Kit quantity</label>
+                  <input type="number" id="qty-FG-CA110" class="qty-input" min="0" max="10" value="0" inputmode="numeric">
+                  <button type="button" class="stepper-btn" data-step="1" aria-label="Add one Indoor Camera Kit">+</button>
+                </div>
+              </li>
+              <li class="product-row" data-sku="FG-CA120" data-name="Outdoor Camera Kit" data-price="169">
+                <img src="images/camera-outdoor.svg" alt="" width="56" height="56">
+                <div class="product-row-info">
+                  <strong>Outdoor Camera Kit</strong>
+                  <span>$169.00</span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" data-step="-1" aria-label="Remove one Outdoor Camera Kit">&minus;</button>
+                  <label class="visually-hidden" for="qty-FG-CA120">Outdoor Camera Kit quantity</label>
+                  <input type="number" id="qty-FG-CA120" class="qty-input" min="0" max="10" value="0" inputmode="numeric">
+                  <button type="button" class="stepper-btn" data-step="1" aria-label="Add one Outdoor Camera Kit">+</button>
+                </div>
+              </li>
+              <li class="product-row" data-sku="FG-CA130" data-name="Door/Window Sensor 2-pack" data-price="49">
+                <img src="images/sensor-door.svg" alt="" width="56" height="56">
+                <div class="product-row-info">
+                  <strong>Door/Window Sensor 2-pack</strong>
+                  <span>$49.00 &middot; <span class="row-note">2 sensors per pack</span></span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" data-step="-1" aria-label="Remove one Door/Window Sensor 2-pack">&minus;</button>
+                  <label class="visually-hidden" for="qty-FG-CA130">Door/Window Sensor 2-pack quantity</label>
+                  <input type="number" id="qty-FG-CA130" class="qty-input" min="0" max="10" value="0" inputmode="numeric">
+                  <button type="button" class="stepper-btn" data-step="1" aria-label="Add one Door/Window Sensor 2-pack">+</button>
+                </div>
+              </li>
+              <li class="product-row" data-sku="FG-CA140" data-name="Motion Sensor" data-price="39">
+                <img src="images/sensor-motion.svg" alt="" width="56" height="56">
+                <div class="product-row-info">
+                  <strong>Motion Sensor</strong>
+                  <span>$39.00</span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" data-step="-1" aria-label="Remove one Motion Sensor">&minus;</button>
+                  <label class="visually-hidden" for="qty-FG-CA140">Motion Sensor quantity</label>
+                  <input type="number" id="qty-FG-CA140" class="qty-input" min="0" max="10" value="0" inputmode="numeric">
+                  <button type="button" class="stepper-btn" data-step="1" aria-label="Add one Motion Sensor">+</button>
+                </div>
+              </li>
+              <li class="product-row" data-sku="FG-CA150" data-name="Smart Siren" data-price="69">
+                <img src="images/siren.svg" alt="" width="56" height="56">
+                <div class="product-row-info">
+                  <strong>Smart Siren</strong>
+                  <span>$69.00</span>
+                </div>
+                <div class="stepper">
+                  <button type="button" class="stepper-btn" data-step="-1" aria-label="Remove one Smart Siren">&minus;</button>
+                  <label class="visually-hidden" for="qty-FG-CA150">Smart Siren quantity</label>
+                  <input type="number" id="qty-FG-CA150" class="qty-input" min="0" max="10" value="0" inputmode="numeric">
+                  <button type="button" class="stepper-btn" data-step="1" aria-label="Add one Smart Siren">+</button>
+                </div>
+              </li>
+            </ul>
+            <p class="note">Want details on a product first? <a href="services.html#products">Compare products</a>.</p>
+          </div>
+
+          <!-- Step 2: plan + install -->
+          <div class="card quote-card" id="plan">
+            <div class="quote-card-head">
+              <span class="step-num" aria-hidden="true">2</span>
+              <div>
+                <h2>Choose a plan</h2>
+                <p>Month-to-month, no contract. You can change it any time.</p>
+              </div>
+            </div>
+
+            <fieldset class="choice-group">
+              <legend>Monitoring</legend>
+              <div class="choice-grid choice-grid--3">
+                <label class="choice">
+                  <input type="radio" name="plan" value="self" checked>
+                  <span class="choice-body">
+                    <strong>Self-Monitor</strong>
+                    <span class="choice-price">$0 / month</span>
+                    <span>Alerts on your phone</span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="plan" value="pro">
+                  <span class="choice-body">
+                    <strong>Pro Monitoring</strong>
+                    <span class="choice-price">$24.99 / month</span>
+                    <span>24/7 monitoring centre and dispatch</span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="plan" value="pro-plus">
+                  <span class="choice-body">
+                    <strong>Pro Plus</strong>
+                    <span class="choice-price">$34.99 / month</span>
+                    <span>Adds cellular backup and video verification</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="choice-group">
+              <legend>Installation</legend>
+              <div class="choice-grid choice-grid--2">
+                <label class="choice">
+                  <input type="radio" name="install" value="diy" checked>
+                  <span class="choice-body">
+                    <strong>Do it yourself</strong>
+                    <span class="choice-price">Free</span>
+                    <span>Step-by-step guide in the app</span>
+                  </span>
+                </label>
+                <label class="choice">
+                  <input type="radio" name="install" value="partner">
+                  <span class="choice-body">
+                    <strong>Partner installer</strong>
+                    <span class="choice-price">Quoted by installer</span>
+                    <span>A local pro installs and sets it up</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <!-- Live summary -->
+        <aside class="quote-summary" aria-labelledby="summary-title">
+          <div class="card summary-card">
+            <h2 id="summary-title">Your quote</h2>
+            <p class="summary-empty" id="summary-empty">Your kit is empty. Pick a starter kit or add products.</p>
+            <ul class="summary-lines" id="summary-lines"></ul>
+            <dl class="summary-totals">
+              <div><dt>Subtotal</dt><dd id="sum-subtotal">$0.00</dd></div>
+              <div class="is-free"><dt>Shipping</dt><dd>Free</dd></div>
+              <div><dt>HST (13%)</dt><dd id="sum-tax">$0.00</dd></div>
+              <div class="summary-total"><dt>Total today</dt><dd id="sum-total">$0.00</dd></div>
+              <div><dt>Monitoring</dt><dd id="sum-monthly">$0.00 / month</dd></div>
+              <div><dt>Installation</dt><dd id="sum-install">Do it yourself (free)</dd></div>
+            </dl>
+            <p class="visually-hidden" id="sum-announce" aria-live="polite"></p>
+            <a class="btn btn--accent summary-cta" href="#details">Continue to your details</a>
+            <p class="note">Estimate in Canadian dollars. Free shipping anywhere in Canada. Tax at Ontario's 13% HST rate.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Phone-only running total while building the kit -->
+    <div class="mobile-bar" id="mobile-bar" hidden>
+      <span><span class="mobile-bar-label">Total today</span> <strong id="mobile-total">$0.00</strong> <span id="mobile-monthly" class="mobile-bar-label"></span></span>
+      <a href="#summary-title">Review quote</a>
+    </div>
+
+    <!-- Step 3: details -->
+    <section class="section section--white" id="details" aria-labelledby="details-title">
+      <div class="container details-layout">
+        <div class="details-main">
+          <div class="quote-card-head">
+            <span class="step-num" aria-hidden="true">3</span>
+            <div>
+              <h2 id="details-title">Send your details</h2>
+              <p>We'll send your quote and answer any questions. Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+            </div>
+          </div>
+
+          <div class="kit-recap" id="kit-recap">
+            <span>Your quote:</span> <strong id="recap-text">No products yet</strong>
+            <a href="#builder">Edit kit</a>
+          </div>
+          <p class="field-error kit-error" id="kit-error"></p>
+
+          <form id="quote-form" class="quote-form" novalidate>
+            <div class="error-summary" id="error-summary" tabindex="-1" hidden>
+              <h3>Please fix the following:</h3>
+              <ul id="error-list"></ul>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="f-name" name="name" autocomplete="off" placeholder="e.g. Alex Sample" aria-describedby="f-name-error" required>
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="f-email" name="email" autocomplete="off" placeholder="e.g. alex@example.com" aria-describedby="f-email-error" required>
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone <span class="optional" id="f-phone-opt">(optional)</span></label>
+                <input type="tel" id="f-phone" name="phone" autocomplete="off" placeholder="e.g. 519-555-0100" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-postal">Postal code <span class="optional">(optional)</span></label>
+                <input type="text" id="f-postal" name="postal" autocomplete="off" placeholder="e.g. N9A 1A1" aria-describedby="f-postal-error">
+                <p class="field-error" id="f-postal-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-home">Home type <span class="req" aria-hidden="true">*</span></label>
+                <select id="f-home" name="home" aria-describedby="f-home-error" required>
+                  <option value="">Choose one</option>
+                  <option>House</option>
+                  <option>Townhouse</option>
+                  <option>Apartment or condo</option>
+                  <option>Cottage or second home</option>
+                  <option>Other</option>
+                </select>
+                <p class="field-error" id="f-home-error"></p>
+              </div>
+              <fieldset class="field field-radios">
+                <legend>Best way to reach you</legend>
+                <label class="radio-inline"><input type="radio" name="contact" value="Email" checked> Email</label>
+                <label class="radio-inline"><input type="radio" name="contact" value="Phone"> Phone</label>
+              </fieldset>
+              <div class="field field--full">
+                <label for="f-message">Anything else we should know? <span class="optional">(optional)</span></label>
+                <textarea id="f-message" name="message" rows="4" placeholder="e.g. We have a dog, and the back door is the one we use most."></textarea>
+              </div>
+              <div class="field field--full">
+                <label class="checkbox">
+                  <input type="checkbox" id="f-consent" name="consent" aria-describedby="f-consent-error" required>
+                  <span>I understand this is a demonstration and nothing I enter is sent or stored. <span class="req" aria-hidden="true">*</span></span>
+                </label>
+                <p class="field-error" id="f-consent-error"></p>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--large" type="submit" id="submit-btn" disabled>Get my quote</button>
+            <noscript><p class="field-error">The quote tool needs JavaScript turned on.</p></noscript>
+          </form>
+
+          <!-- Confirmation (shown after a valid submit) -->
+          <div class="confirmation" id="confirmation" tabindex="-1" hidden>
+            <div class="confirmation-head">
+              <div class="confirmation-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
+              </div>
+              <div>
+                <h3 id="confirm-title">Thanks! Your demo quote is ready.</h3>
+                <p>Reference <strong id="confirm-ref"></strong>. In a live system, the WHSS team would contact you by <span id="confirm-contact"></span> within one business day.</p>
+              </div>
+            </div>
+            <dl class="confirm-details" id="confirm-details"></dl>
+
+            <div class="record-view">
+              <span class="eyebrow">MIS connection &middot; Chapter 5</span>
+              <h3>How this quote would be stored</h3>
+              <p>A real quote system would save your request as related records in a database. One row goes in a <strong>Quotes</strong> table, and one row per product goes in a <strong>Quote_Lines</strong> table. <code>QuoteID</code> is the <em>primary key</em> that links them, and each line's <code>SKU</code> is a <em>foreign key</em> to the product's master record. This demo builds the records on screen only. Nothing is saved.</p>
+              <h4 id="rec-quotes-title">Quotes</h4>
+              <div class="table-wrap" tabindex="0" role="region" aria-labelledby="rec-quotes-title">
+                <table class="table" id="record-quote"></table>
+              </div>
+              <h4 id="rec-lines-title">Quote_Lines</h4>
+              <div class="table-wrap" tabindex="0" role="region" aria-labelledby="rec-lines-title">
+                <table class="table" id="record-lines"></table>
+              </div>
+            </div>
+
+            <div class="btn-row">
+              <button class="btn btn--primary" type="button" id="start-over">Start a new quote</button>
+              <a class="btn btn--ghost" href="index.html">Back to home</a>
+            </div>
+          </div>
+        </div>
+
+        <aside class="details-side" aria-labelledby="next-title">
+          <h3 id="next-title">What happens next</h3>
+          <ol class="steps steps--compact">
+            <li><strong>We review your kit</strong><span>A Windsor team member checks your kit fits your home.</span></li>
+            <li><strong>We send your quote</strong><span>You get a written quote by email or phone.</span></li>
+            <li><strong>We ship or book an installer</strong><span>Your kit is packed in Windsor and shipped free, or we connect you with a partner installer.</span></li>
+          </ol>
+          <div class="contact-card">
+            <span class="contact-card-label">Rather talk to someone?</span>
+            <span>(519) 555-0142</span>
+            <span>hello@whss.example</span>
+            <span>Mon&ndash;Fri, 8:00 a.m.&ndash;6:00 p.m.</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand"><img src="images/logo-mark.svg" alt="" width="34" height="37">WHSS</div>
+          <p>Windsor Home Security Systems designs and assembles DIY home security kits in Windsor, Ontario.</p>
+          <address class="footer-contact">
+            <span>Windsor, Ontario, Canada</span>
+            <span>Phone: (519) 555-0142</span>
+            <span>Email: hello@whss.example</span>
+            <span>Mon&ndash;Fri, 8:00 a.m.&ndash;6:00 p.m.</span>
+          </address>
+        </div>
+        <nav aria-label="Footer">
+          <h2>Pages</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Products &amp; Services</a></li>
+            <li><a href="quote.html">Get a Quote</a></li>
+            <li><a href="research.html">MIS Research</a></li>
+            <li><a href="references.html">References</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h2>Project team</h2>
+          <ul class="footer-list">
+            <li>Imisi Akinwekomi</li>
+            <li>Matthew Tracey</li>
+            <li>Mukhwinder Singh</li>
+            <li>Noah Egglezos</li>
+            <li>Sebastian Murillo Ibanez</li>
+            <li>Theron Inglis</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer-bottom">&copy; <span id="year">2026</span> Windsor Home Security Systems</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+  <script src="js/quote.js" defer></script>
+</body>
+</html>
