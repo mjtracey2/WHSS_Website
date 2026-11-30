@@ -1,5 +1,5 @@
 /* WHSS — reading aids for the MIS Research page:
-   progress bar, contents highlight, reading time and back-to-top.
+   progress bar, contents highlight and back-to-top.
    Everything is worked out from the page itself, so nothing here needs
    editing when the research text is added or changed. */
 (function () {
@@ -10,25 +10,9 @@
 
   var bar = document.getElementById('read-progress-bar');
   var backToTop = document.getElementById('back-to-top');
-  var readingTime = document.getElementById('reading-time');
   var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.paper-toc a[href^="#"]'));
   var sections = tocLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); })
                          .filter(Boolean);
-
-  // ---------- Reading time (only once real text replaces the placeholders) ----------
-  (function () {
-    var bodies = paper.querySelectorAll('.paper-body');
-    var words = 0;
-    bodies.forEach(function (b) {
-      if (b.querySelector('.placeholder')) return;
-      words += (b.textContent.trim().match(/\S+/g) || []).length;
-    });
-    if (words >= 200) {
-      var minutes = Math.max(1, Math.round(words / 220));   // ~220 words per minute
-      readingTime.textContent = 'About ' + minutes + ' minute read';
-      readingTime.hidden = false;
-    }
-  })();
 
   // ---------- Progress bar and back-to-top ----------
   function onScroll() {
