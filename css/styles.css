@@ -1118,7 +1118,7 @@ main:focus { outline: none; }
 /* Team */
 .team-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(2, 1fr); }
 @media (min-width: 640px) { .team-grid { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 1000px) { .team-grid { grid-template-columns: repeat(6, 1fr); } }
+@media (min-width: 1000px) { .team-grid { grid-template-columns: repeat(5, 1fr); } }
 .team-grid li {
   display: flex; flex-direction: column; align-items: center; gap: var(--s-2); text-align: center;
   padding: var(--s-4) var(--s-3);
