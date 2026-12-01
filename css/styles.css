@@ -1116,15 +1116,21 @@ main:focus { outline: none; }
 .query-explain { margin: var(--s-3) 0 0; color: var(--c-text); }
 
 /* Team */
-.team-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(2, 1fr); }
-@media (min-width: 640px) { .team-grid { grid-template-columns: repeat(3, 1fr); } }
-@media (min-width: 1000px) { .team-grid { grid-template-columns: repeat(5, 1fr); } }
+/* Flex rather than grid so a part-filled last row sits centred under the full rows */
+.team-grid { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--s-3); }
+.team-grid li { flex: 0 0 calc((100% - var(--s-3)) / 2); }
+@media (min-width: 640px) { .team-grid li { flex-basis: calc((100% - 2 * var(--s-3)) / 3); } }
+@media (min-width: 1000px) { .team-grid li { flex-basis: calc((100% - 4 * var(--s-3)) / 5); } }
 .team-grid li {
-  display: flex; flex-direction: column; align-items: center; gap: var(--s-2); text-align: center;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--s-2); text-align: center;
   padding: var(--s-4) var(--s-3);
   background: var(--c-surface); border: 1px solid var(--c-border); border-radius: 14px;
 }
-.team-grid strong { color: var(--c-navy); font-family: var(--font-head); }
+/* Room for a two-line name on every card, so the avatars line up across the row */
+.team-grid strong {
+  color: var(--c-navy); font-family: var(--font-head); line-height: 1.35;
+  min-height: calc(2 * 1.35em); display: flex; align-items: center; justify-content: center;
+}
 .avatar {
   width: 64px; height: 64px; display: grid; place-items: center; border-radius: 50%;
   background: var(--c-navy); color: var(--c-on-dark);
